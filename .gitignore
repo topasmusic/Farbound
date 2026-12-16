@@ -34,3 +34,15 @@
 !/26.2/gradlew.bat
 /26.2/src/**/.DS_Store
 /26.2/src/test/
+
+!/26.4/
+/26.4/*
+!/26.4/src/
+!/26.4/gradle/
+!/26.4/build.gradle
+!/26.4/settings.gradle
+!/26.4/gradle.properties
+!/26.4/gradlew
+!/26.4/gradlew.bat
+/26.4/src/**/.DS_Store
+/26.4/src/test/

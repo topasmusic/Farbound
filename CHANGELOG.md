@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2 · Minecraft 26.4 Fabric
+
+- Added Fabric support for Minecraft 26.4.
+
 ## 1.0.2 · Minecraft 26.2 and 26.3 · 29 October 2026
 
 - The wait for a new expedition counts down live and the button becomes available automatically.
